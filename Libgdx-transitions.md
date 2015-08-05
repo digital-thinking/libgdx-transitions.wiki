@@ -1,37 +1,6 @@
 Hi just a short code example. this class is from the first pull request for libGDX. I decided to put it on a seperate library. You can just replace GdxTest with ApplicationListener and rename package etc. This should give you enough information how the lib is used.
 
-`package com.badlogic.gdx.tests;
-
-import java.util.ArrayList;
-
-import com.badlogic.gdx.Gdx;
-import com.badlogic.gdx.Input;
-import com.badlogic.gdx.Screen;
-import com.badlogic.gdx.ScreenAdapter;
-import com.badlogic.gdx.graphics.Color;
-import com.badlogic.gdx.graphics.GL20;
-import com.badlogic.gdx.graphics.Texture;
-import com.badlogic.gdx.graphics.g2d.Batch;
-import com.badlogic.gdx.graphics.g2d.SpriteBatch;
-import com.badlogic.gdx.graphics.g2d.TextureRegion;
-import com.badlogic.gdx.math.Interpolation;
-import com.badlogic.gdx.scenes.scene2d.Actor;
-import com.badlogic.gdx.scenes.scene2d.InputEvent;
-import com.badlogic.gdx.scenes.scene2d.Stage;
-import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
-import com.badlogic.gdx.tests.utils.GdxTest;
-import com.badlogic.gdx.utils.Logger;
-import com.badlogic.gdx.utils.viewport.FitViewport;
-import com.ixeption.libgdx.transitions.FadingGame;
-import com.ixeption.libgdx.transitions.ScreenTransition;
-import com.ixeption.libgdx.transitions.TransitionListener;
-import com.ixeption.libgdx.transitions.impl.AlphaFadingTransition;
-import com.ixeption.libgdx.transitions.impl.ColorFadeTransition;
-import com.ixeption.libgdx.transitions.impl.RotatingTransition;
-import com.ixeption.libgdx.transitions.impl.RotatingTransition.TransitionScaling;
-import com.ixeption.libgdx.transitions.impl.SlicingTransition;
-import com.ixeption.libgdx.transitions.impl.SlidingTransition;
-
+`
 public class ScreenTransitionTest extends GdxTest {
 
 	final String tag = ScreenTransitionTest.class.getSimpleName();
