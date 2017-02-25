@@ -1,5 +1,6 @@
 Hi just a short code example. this class is from the first pull request for libGDX. I decided to put it on a seperate library. You can just replace GdxTest with ApplicationListener and rename package etc. This should give you enough information how the lib is used.
-`
+
+```java
 
 
     public class ScreenTransitionTest extends GdxTest {
@@ -209,4 +210,5 @@ Hi just a short code example. this class is from the first pull request for libG
 
 	}
 
-}`
+}
+```
