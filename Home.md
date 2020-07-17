@@ -44,7 +44,7 @@ Hi just a short code example. this class is from the first pull request for libG
 			};
 
 			actor.setBounds(15, 15, 200, 200);
-			actor.setOrigin(50, 50);
+			actor.setOrigin(50, offset);
 
 			final TextureRegion regionBG = new TextureRegion(new Texture(bgImage));
 			final Actor bg = new Actor() {
